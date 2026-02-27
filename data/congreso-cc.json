@@ -1,0 +1,22 @@
+{
+  "video_id": "ID_DE_YOUTUBE",
+  "metadata": {
+    "titulo": "Entrevistas CC - Sesión 01",
+    "fecha": "2026-02-27",
+    "organismo": "Congreso de la República"
+  },
+  "analisis_candidatos": [
+    {
+      "nombre": "Nombre Completo",
+      "timestamp": "01:20:05",
+      "segundos_inicio": 4805,
+      "postura_categoria": "Conservador / Institucionalista",
+      "perfil_especifico": "Originalista Estricto",
+      "cita_referencia": "Texto exacto de la transcripción...",
+      "probabilidades": {
+        "Institucionalista": 0.92,
+        "Garantista": 0.08
+      }
+    }
+  ]
+}
